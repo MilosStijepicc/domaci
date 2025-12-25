@@ -1,0 +1,58 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+.wrapovanje {
+	width: 100%;
+	white-space: nowrap;
+}
+.tabelica {
+	width: 100%;
+	border-collapse: collapse;
+}
+.tabelica th {
+	background-color: black;
+	height: 50px;
+	color: white;
+	text-align: center;
+}
+.tabelica td {
+	text-align: center;
+	padding: 10px;
+}
+.tabelica th:hover {
+	cursor: pointer;
+}
+.tabelica td:hover {
+	cursor: pointer;
+	background-color: rgb(171, 187, 28);
+}
+.tabelica,
+.tabelica td,
+.tabelica th {
+	border-collapse: collapse;
+	padding: 1.5rem;
+}
+.tabelica tr:nth-child(even) {
+	background-color: white;
+	transition: 2s ease-in-out;
+}
+
+.tabelica tr:nth-child(odd) {
+	background-color: gray;
+	transition: 2s ease-in-out;
+}
+
+@media only screen and (max-width: 640px) {
+	.tabelica {
+		max-width: 100%;
+	}
+
+	.tabelica tr:nth-child(even):hover {
+		background-color: blue;
+	}
+
+	.tabelica tr:nth-child(odd):hover {
+		background-color: green;
+	}
+}
